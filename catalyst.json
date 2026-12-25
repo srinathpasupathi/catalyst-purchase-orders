@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["purchase_orders"],
+    "ignore": [],
+    "source": "functions"
+  }
+}

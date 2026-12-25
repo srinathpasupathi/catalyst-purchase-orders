@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Purchase orders</title>
+<style>/*style*/</style>
+</head>
+<body>
+<header class="screen"><h1>Purchase orders</h1> <p id="who" class="small" hidden><span id="me"></span> <button id="forget" type="button" class="plain">Forget the key</button></p></header>
+<main>
+  <p id="notice" class="screen" role="status"></p>
+  <p id="retry" class="row screen" hidden><button id="again" type="button">Try again</button> <a id="to-list" href="#">Back to the list</a></p>
+  <form id="key-form" class="screen">
+    <label>Your key <input name="key" type="password" autocomplete="off" required></label>
+    <p class="small">The key stays in this browser tab until you close it. Everything you do is saved with your name.</p>
+    <button>Open</button>
+  </form>
+
+  <section id="list-view" class="screen" hidden>
+    <p class="row"><a class="button" href="#new">New request</a>
+      <label class="inline">Show <select id="show">
+        <option value="all">all orders</option><option value="approve">waiting for me</option>
+        <option value="open">open orders</option><option value="problems">orders with a problem</option>
+      </select></label></p>
+    <ul id="orders" class="list"></ul>
+    <p id="list-end" class="small"></p>
+    <button id="more" type="button" class="plain" hidden>Look at older orders</button>
+  </section>
+
+  <form id="editor" class="screen" hidden>
+    <p><a id="editor-back" href="#">Back</a></p>
+    <h2 id="editor-title"></h2>
+    <p id="editor-hint" class="small"></p>
+    <label>Supplier <input name="supplier" maxlength="100" required></label>
+    <label>Supplier address <input name="supplierAddress" maxlength="200"></label>
+    <label>What is it for? (not printed on the order) <input name="reason" maxlength="300" required></label>
+    <div class="pair"><label>Currency <select name="currency"></select></label> <label>Needed by <input name="neededBy" type="date"></label></div>
+    <h3>Lines, prices without tax</h3>
+    <div id="editor-lines"></div>
+    <button id="add-line" type="button" class="plain">Add a line</button>
+    <p>Total: <strong id="editor-total"></strong></p>
+    <button id="editor-save">Send for approval</button>
+  </form>
+
+  <section id="order-view" hidden>
+    <p class="screen"><a href="#">Back to the list</a></p>
+    <div id="state" class="box screen"></div>
+    <div id="actions" class="row screen"></div>
+    <form id="panel" class="box screen" hidden></form>
+    <p id="not-approved" class="print-only" hidden>This is not an order. It has no valid approval.</p>
+    <article id="sheet"></article>
+    <section id="match" class="screen"></section>
+    <section class="screen"><h2>History</h2><ol id="history" class="list"></ol></section>
+  </section>
+</main>
+<script>/*script*/</script>
+</body>
+</html>

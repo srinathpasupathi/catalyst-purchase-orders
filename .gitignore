@@ -1,0 +1,8 @@
+node_modules/
+.catalystrc
+.build/
+*.log
+.env
+# Names, amounts and key hashes of your people
+functions/purchase_orders/people.json
+REPO.json

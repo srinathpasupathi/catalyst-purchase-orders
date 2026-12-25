@@ -1,0 +1,8 @@
+{
+  "company": "Example Company Ltd",
+  "deliverTo": "1 Sample Street, Exampletown",
+  "zone": "Europe/London",
+  "numberPrefix": "PO-",
+  "firstNumber": 1,
+  "currencies": { "EUR": 2, "GBP": 2, "JPY": 0 }
+}

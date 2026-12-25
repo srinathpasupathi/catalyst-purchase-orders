@@ -1,0 +1,16 @@
+{
+  "name": "catalyst-purchase-orders",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Purchase requests, approvals, deliveries and invoice checks on Catalyst by Zoho",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "npm ci --prefix functions/purchase_orders",
+    "keys": "node dev/keys.js",
+    "dev": "node dev/server.js",
+    "test": "node --test --test-timeout=60000"
+  }
+}

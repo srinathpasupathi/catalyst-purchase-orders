@@ -1,0 +1,7 @@
+[
+  { "id": "emma", "name": "Emma Example", "roles": [] },
+  { "id": "mia", "name": "Mia Muster", "roles": [], "approveUpTo": { "EUR": 50000, "GBP": 50000 } },
+  { "id": "max", "name": "Max Muster", "roles": [], "approveUpTo": { "EUR": 5000000, "GBP": 5000000, "JPY": 500000000 } },
+  { "id": "tom", "name": "Tom Example", "roles": ["order", "receive"] },
+  { "id": "ada", "name": "Ada Sample", "roles": ["invoice"] }
+]

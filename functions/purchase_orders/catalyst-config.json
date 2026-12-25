@@ -1,0 +1,10 @@
+{
+  "deployment": {
+    "name": "purchase_orders",
+    "stack": "node24",
+    "type": "advancedio"
+  },
+  "execution": {
+    "main": "index.js"
+  }
+}
